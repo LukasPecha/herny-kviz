@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "Ktoré štúdio vyvinulo hru League of Legends?",
+    "answers": ["Valve", "Riot Games", "Blizzard", "Epic Games"],
+    "correct": 1,
+    "category": "League of Legends"
+  },
+  {
+    "id": 2,
+    "question": "Pre ktorú hru vznikol Counter-Strike ako pôvodný mod?",
+    "answers": ["Doom", "Quake", "Unreal Tournament", "Half-Life"],
+    "correct": 3,
+    "category": "Counter-Strike"
+  },
+  {
+    "id": 3,
+    "question": "Ktorá spoločnosť vyvinula pôvodný Resident Evil z roku 1996?",
+    "answers": ["Capcom", "Konami", "Square Enix", "Namco"],
+    "correct": 0,
+    "category": "Resident Evil"
+  },
+  {
+    "id": 4,
+    "question": "Ako sa volá hlavná mapa 5v5 v League of Legends?",
+    "answers": ["Howling Abyss", "Piltover", "Summoner's Rift", "Bilgewater"],
+    "correct": 2,
+    "category": "League of Legends"
+  },
+  {
+    "id": 5,
+    "question": "Ako sa volajú dva tímy v klasickom režime Counter-Strike?",
+    "answers": ["Červení a Modrí", "Terrorists a Counter-Terrorists", "Útočníci a Obrancovia", "Agenti a Žoldnieri"],
+    "correct": 1,
+    "category": "Counter-Strike"
+  },
+  {
+    "id": 6,
+    "question": "Ako sa volá korporácia, ktorá stojí za vírusmi v sérii Resident Evil?",
+    "answers": ["Aperture Science", "Abstergo", "Umbrella Corporation", "Shinra"],
+    "correct": 2,
+    "category": "Resident Evil"
+  },
+  {
+    "id": 7,
+    "question": "Čo musí tím zničiť v nepriateľskej základni, aby vyhral zápas v League of Legends?",
+    "answers": ["Baron", "Nexus", "Dragon", "Inhibitor"],
+    "correct": 1,
+    "category": "League of Legends"
+  },
+  {
+    "id": 8,
+    "question": "Do ktorej kategórie zbraní patrí AWP v Counter-Strike?",
+    "answers": ["Samopal", "Brokovnica", "Pištoľ", "Odstreľovacia puška"],
+    "correct": 3,
+    "category": "Counter-Strike"
+  },
+  {
+    "id": 9,
+    "question": "Ako sa volá mesto, v ktorom sa odohráva Resident Evil 2?",
+    "answers": ["Silent Hill", "Gotham", "Rapture", "Raccoon City"],
+    "correct": 3,
+    "category": "Resident Evil"
+  },
+  {
+    "id": 10,
+    "question": "Ktorý champion v League of Legends je známy ako Nine-Tailed Fox?",
+    "answers": ["Lux", "Jinx", "Katarina", "Ahri"],
+    "correct": 3,
+    "category": "League of Legends"
+  },
+  {
+    "id": 11,
+    "question": "Čo používa Counter-Terrorist, aby rýchlejšie zneškodnil bombu?",
+    "answers": ["Defuse kit", "Kevlar", "Flashbang", "Zeus"],
+    "correct": 0,
+    "category": "Counter-Strike"
+  },
+  {
+    "id": 12,
+    "question": "Ako sa volá vírus, ktorý spôsobil nákazu v pôvodnom Resident Evil?",
+    "answers": ["G-vírus", "Las Plagas", "T-vírus", "C-vírus"],
+    "correct": 2,
+    "category": "Resident Evil"
+  },
+  {
+    "id": 13,
+    "question": "Ako sa nazývajú hrateľné postavy v League of Legends?",
+    "answers": ["Heroes", "Champions", "Agents", "Operators"],
+    "correct": 1,
+    "category": "League of Legends"
+  },
+  {
+    "id": 14,
+    "question": "Ktorá spoločnosť vyvíja Counter-Strike 2?",
+    "answers": ["Valve", "Riot Games", "Ubisoft", "Activision"],
+    "correct": 0,
+    "category": "Counter-Strike"
+  },
+  {
+    "id": 15,
+    "question": "Ako sa volá sestra Chrisa Redfielda v sérii Resident Evil?",
+    "answers": ["Jill Valentine", "Ada Wong", "Claire Redfield", "Rebecca Chambers"],
+    "correct": 2,
+    "category": "Resident Evil"
+  }
+]
