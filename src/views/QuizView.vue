@@ -1,5 +1,6 @@
 <script setup>
 import { useQuizStore } from '@/stores/quiz'
+import QuestionCard from '@/components/QuestionCard.vue'
 
 const quiz = useQuizStore()
 </script>
@@ -7,8 +8,7 @@ const quiz = useQuizStore()
 <template>
   <section>
     <h1>Kvíz</h1>
-    <p>{{ quiz.currentQuestion.question }}</p>
+    <QuestionCard :question="quiz.currentQuestion" @answer="quiz.answer" />
     <p>Skóre: {{ quiz.score }}</p>
-    <button @click="quiz.answer(1)">Odpoveď 2</button>
   </section>
 </template>
