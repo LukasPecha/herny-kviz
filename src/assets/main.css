@@ -14,3 +14,12 @@ body {
   margin: 0 auto;
   padding: 2rem;
 }
+@media (max-width: 600px) {
+  .content {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}

@@ -45,4 +45,12 @@
   color: white;
   text-decoration: underline;
 }
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+}
 </style>
