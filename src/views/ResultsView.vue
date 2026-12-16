@@ -16,6 +16,7 @@ if (!quiz.finished) {
 
 function saveScore(name) {
   leaderboard.addEntry(name, quiz.score, quiz.questions.length, quiz.selectedCategory)
+  quiz.reset()
   router.push({ name: 'leaderboard' })
 }
 

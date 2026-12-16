@@ -1,6 +1,3 @@
-    <script setup>
-</script>
-
 <template>
   <nav class="navbar">
     <span class="logo">Herný kvíz</span>
@@ -17,7 +14,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1rem 2rem;
+  padding: 0.9rem 2rem;
   background: #1e1b4b;
   color: white;
 }
@@ -29,21 +26,32 @@
 
 .links {
   display: flex;
-  gap: 1.5rem;
+  gap: 0.6rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .links a {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
   color: #c7d2fe;
   text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
-.links a:hover,
-.links a.router-link-exact-active {
+.links a:hover {
+  background: rgba(199, 210, 254, 0.15);
   color: white;
-  text-decoration: underline;
+}
+
+.links a.router-link-exact-active {
+  background: #4f46e5;
+  border-color: #6366f1;
+  color: white;
 }
 
 @media (max-width: 600px) {
